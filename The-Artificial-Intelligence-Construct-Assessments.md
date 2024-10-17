@@ -1,0 +1,1 @@
+# The Assessment of AI Models Utilizing Elements of Psychometrics and Personality Psychology to establish any correlations within potential emergent LLM construct-like properties.
