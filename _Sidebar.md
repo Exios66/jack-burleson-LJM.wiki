@@ -24,8 +24,8 @@
 - 🏆 [Achievements](https://github.com/Exios66/jack-burleson-LJM/wiki/Achievements)
 
 ## 🚀 [Current Projects](https://github.com/Exios66/jack-burleson-LJM/wiki/Current-Projects)
-- 🔬 [Project Alpha](https://github.com/Exios66/jack-burleson-LJM/wiki/Project-Alpha)
-- 🧪 [Project Beta](https://github.com/Exios66/jack-burleson-LJM/wiki/Project-Beta)
+- 🔬 [Project Alpha](https://github.com/Exios66/jack-burleson-LJM/wiki/The-Morningstar-Virtue-Theory)
+- 🧪 [Project Beta](https://github.com/Exios66/jack-burleson-LJM/wiki/Ai-Personality-Analysis)
 - 🔮 [Future Ideas](https://github.com/Exios66/jack-burleson-LJM/wiki/Future-Project-Ideas)
 
 ## 📚 [Literature Reviews](https://github.com/Exios66/jack-burleson-LJM/wiki/Literature-Reviews)
