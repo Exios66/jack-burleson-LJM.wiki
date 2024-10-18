@@ -1,5 +1,8 @@
 # Technical Spec Docs
 
+## API Reference OpenAi
+[Open Ai | API Reference](https://platform.openai.com/docs/api-reference/streaming)
+
 ## Next.js
 [Next Js | Docs](https://nextjs.org/docs)
 
