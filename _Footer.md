@@ -12,7 +12,7 @@
   <h3>📚 Quick Navigation</h3>
   <p>
     <a href="https://github.com/Exios66/jack-burleson-LJM/wiki">🏠 Home</a> | 
-    <a href="https://github.com/Exios66/jack-burleson-LJM/wiki/Documentation">📄 Docs</a> | 
+    <a href="https://github.com/Exios66/jack-burleson-LJM/wiki/Knowledge-Library">📄 Docs</a> | 
     <a href="https://github.com/Exios66/jack-burleson-LJM/wiki/Current-Projects">🚀 Projects</a>
   </p>
 
